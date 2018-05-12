@@ -1,1 +1,1 @@
-Welcome to the GeniusBar wiki! haha
+Welcome to the GeniusBar wiki! 
